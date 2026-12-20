@@ -8,7 +8,7 @@ Install the [free Edge extension](https://microsoftedge.microsoft.com/addons/det
 
 **Why is usage missing?** Open Claude.ai with the selected account, then select **Refresh usage**. A reading depends on the information Claude makes available for that session.
 
-**Where is my license?** Check the receipt from Gumroad. In the extension, open **View Pro**, enter your license key, select **Activate Pro** and allow the requested connection to Gumroad for verification. Keep the key private.
+**Where is my license?** Check the receipt from Gumroad. In the extension, open **View Pro** or **Plan details**, enter your license key, select **Activate Pro** and allow the requested connection to Gumroad for verification. Keep the key private.
 
 **Changed devices or reinstalled?** A new browser profile may need another activation. For a reset, payment problem or refund request, contact the seller through your original Gumroad receipt. Never include order details in a public issue.
 

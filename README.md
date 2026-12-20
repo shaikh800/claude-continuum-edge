@@ -30,7 +30,7 @@ Open **Migrate Chat** on a conversation you are allowed to transfer. Choose the 
 | Price | US$0 | US$13.99 once |
 | Get started | [Install on Edge](https://microsoftedge.microsoft.com/addons/detail/claude-continuum/mpfegphpgkmhafhfhmeolgoaipbngibl) | [Buy a license on Gumroad](https://shaikhalam6.gumroad.com/l/fnhgzk) |
 
-Try the free extension first. If you need more profiles, a Pro license covers **two personal browser activations**. Open **View Pro**, enter the license key from your Gumroad receipt and select **Activate Pro**. There is no recurring extension fee.
+Try the free extension first. If you need more profiles, a Pro license covers **two personal browser activations**. Open **View Pro** (or **Plan details** when all three free slots are full), enter the license key from your Gumroad receipt and select **Activate Pro**. There is no recurring extension fee.
 
 **Continuum Pro and Claude Pro are separate products.** This independent extension is not affiliated with Anthropic. It does not include Claude accounts, subscriptions or credits, or change Claude usage limits.
 
